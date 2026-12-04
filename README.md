@@ -229,6 +229,8 @@ El sistema modela una estructura de datos relacional para el control operativo y
 * Un producto da origen a múltiples unidades físicas o lotes producidos e inspeccionados.
 
 
+<img width="960" height="1280" alt="18" src="https://github.com/user-attachments/assets/d40c92ab-d691-4878-aec0-6f0d5fbac0d6" />
+
 
 
 7. Unidad ↔ Inspección de calidad (Relación 1:N / 1:1):
